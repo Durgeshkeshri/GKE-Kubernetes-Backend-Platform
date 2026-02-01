@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+data:
+  GCP_PROJECT_ID: gke-k8s-backend-platform
+  GCS_BUCKET_NAME: gke-k8s-backend-bucket
